@@ -6,52 +6,58 @@ implementation "com.github.dips25:ButtonAnimProgress:v1.1"
 
 ### Add in layout
 
-`* <com.example.buttonprogressbar.ButtonProgress`
-*         `android:layout_width="match_parent"`
-*         `android:layout_height="50dp"`
-*         `app:layout_constraintTop_toTopOf="parent"`
-*         `android:layout_margin="20dp"`
-*         `custom:text="Click"`
-*         `custom:textColor="@color/white"`
-*         `custom:textSize="12"`
-*         `custom:backgroundColor="@android:color/holo_green_dark"`
-*         `custom:progressBackground="@android:color/holo_blue_dark"`
-*         `custom:drawable="@drawable/gradient_drawable"`
-*         `custom:typeface="@font/font_default"`
-*         `custom:duration="300"`
-*         `android:id="@+id/button_progress"/>`
+```
+ <com.example.buttonprogressbar.ButtonProgress
+         android:layout_width="match_parent"
+         android:layout_height="50dp"
+         app:layout_constraintTop_toTopOf="parent"
+         android:layout_margin="20dp"
+         custom:text="Click"
+         custom:textColor="@color/white"
+         custom:textSize="12"
+         custom:backgroundColor="@android:color/holo_green_dark"
+         custom:progressBackground="@android:color/holo_blue_dark"
+         custom:drawable="@drawable/gradient_drawable"
+         custom:typeface="@font/font_default"
+         custom:duration="300"
+         android:id="@+id/button_progress"/>
+```
 
 
 ### Start and stop accordingly
 
- `var bp: ButtonProgress = findViewById(com.example.buttonprogressbar.R.id.button_progress);`
+```
+ var bp: ButtonProgress = findViewById(com.example.buttonprogressbar.R.id.button_progress);
 
-        `bp.setOnClickListener {`
+        bp.setOnClickListener {
             
-            `//start Animation`
-            `bp.setAnim(Anim.RESUME)`
+            //start Animation
+            bp.setAnim(Anim.RESUME)
 
-            `Handler().postDelayed(object:Runnable{`
+            Handler().postDelayed(object:Runnable{
 
-                `override fun run() {`
+                override fun run() {
                     
-                    `//stop Animation`
-                    `bp.setAnim(Anim.STOP)`
-                `}`
+                    //stop Animation
+                    bp.setAnim(Anim.STOP)
+                }
 
 
-            `},2000)`
-        `}`
+            },2000)
+        }
+```
 
 ### Modify
+```
 
-        `custom:text="Click"`
-        `custom:textColor="@color/white"`
-        `custom:textSize="12"`
-        `custom:backgroundColor="@android:color/holo_green_dark"`
-        `custom:progressBackground="@android:color/holo_blue_dark"`
-        `custom:drawable="@drawable/gradient_drawable"`
-        `custom:typeface="@font/font_default"`
-        `custom:duration="300"`
+        custom:text="Click"
+        custom:textColor="@color/white"
+        custom:textSize="12"
+        custom:backgroundColor="@android:color/holo_green_dark"
+        custom:progressBackground="@android:color/holo_blue_dark"
+        custom:drawable="@drawable/gradient_drawable"
+        custom:typeface="@font/font_default"
+        custom:duration="300"
+```
 
 ![Screen_recording_20250418_082531](https://github.com/user-attachments/assets/e2c3a6eb-4585-484f-9a71-912d21e45e51)
